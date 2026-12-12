@@ -33,7 +33,7 @@ class TelegramNotifier:
             )
 
         self.base_url = (
-            f"https://morning-dream-7e18.kotokatu320.workers.dev/"
+            f"https://api.telegram.org/"
             f"bot{self.bot_token}"
         )
 
